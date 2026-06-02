@@ -1,0 +1,1895 @@
+{
+  "users": [
+    {
+      "id": "2b9d616b-98c9-40c6-97dc-54e8b9eb156c",
+      "username": "superadmin",
+      "role": "Super Admin",
+      "passwordHash": "$2b$10$V75zcu4JWeT3x7rfiam6MeGiUUFyRLP/iy8/D2ajSmFF59o8.ii22",
+      "createdAt": "2026-06-02T07:48:02.700Z"
+    },
+    {
+      "id": "d4f218de-7cbe-4b9f-bc78-037dfc1da896",
+      "username": "admin",
+      "role": "Admin",
+      "passwordHash": "$2b$10$JEUh165gZyfMyFeR9D6QguLr/b97v7ivGPU2/ULBvD9RUyoZxvmM6",
+      "createdAt": "2026-06-02T07:48:03.148Z"
+    },
+    {
+      "id": "6ba17807-741b-4a61-914c-0976c63b1188",
+      "username": "manager",
+      "role": "Manager",
+      "passwordHash": "$2b$10$rNh3SsLUt34NzO0DeLnkY.TZziotP9tbH3Nukiq1YUng0S3KbqH2G",
+      "createdAt": "2026-06-02T07:48:03.422Z"
+    },
+    {
+      "id": "0c732ba2-61b8-4a27-8002-e22711aa9a02",
+      "username": "cashier",
+      "role": "Cashier",
+      "passwordHash": "$2b$10$uONSKjGZ3JorSABcDjbi5.m3cKOJxIn7C6RG45fIkYb722X5LtfoS",
+      "createdAt": "2026-06-02T07:48:03.706Z"
+    },
+    {
+      "id": "ac47c90a-15a5-4c55-a6a2-83607c96004e",
+      "username": "waiter",
+      "role": "Waiter",
+      "passwordHash": "$2b$10$in8chFv5op.m6/J0LQWsXepp53ft58QdRJgt3rqm472vg1oTqZWXW",
+      "createdAt": "2026-06-02T07:48:04.071Z"
+    },
+    {
+      "id": "2e85d45d-f6b0-4f40-b7d9-23dd49ab7206",
+      "username": "kitchen",
+      "role": "Kitchen Staff",
+      "passwordHash": "$2b$10$EH6aCrRiZBIle7.8QgKr3uxR3ziVO8GVa..0mTkm9hkDS/zSDv/2m",
+      "createdAt": "2026-06-02T07:48:04.342Z"
+    },
+    {
+      "id": "1030f1bb-2570-43c6-aa71-c62fedf8a288",
+      "username": "bar",
+      "role": "Bar Staff",
+      "passwordHash": "$2b$10$tglGe8Liq8y6boHCkPpR/eubdo4tYkV6RlaSiQjs1m44haIRUYEsW",
+      "createdAt": "2026-06-02T07:48:04.577Z"
+    }
+  ],
+  "menuItems": [
+    {
+      "id": "food-1",
+      "name": "Pilau",
+      "category": "Food",
+      "price": 3500,
+      "description": "Delicious traditional and modern Pilau prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-1.jpg",
+      "image_url": "/static/images/foods/food-1.jpg",
+      "image_name": "food-1.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-2",
+      "name": "Wali Kuku",
+      "category": "Food",
+      "price": 5500,
+      "description": "Delicious traditional and modern Wali Kuku prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-2.jpg",
+      "image_url": "/static/images/foods/food-2.jpg",
+      "image_name": "food-2.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-3",
+      "name": "Wali Maharage",
+      "category": "Food",
+      "price": 7500,
+      "description": "Delicious traditional and modern Wali Maharage prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-3.jpg",
+      "image_url": "/static/images/foods/food-3.jpg",
+      "image_name": "food-3.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-4",
+      "name": "Ugali Samaki",
+      "category": "Food",
+      "price": 9500,
+      "description": "Delicious traditional and modern Ugali Samaki prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-4.jpg",
+      "image_url": "/static/images/foods/food-4.jpg",
+      "image_name": "food-4.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-5",
+      "name": "Ugali Nyama",
+      "category": "Food",
+      "price": 11500,
+      "description": "Delicious traditional and modern Ugali Nyama prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-5.jpg",
+      "image_url": "/static/images/foods/food-5.jpg",
+      "image_name": "food-5.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-6",
+      "name": "Ugali Kuku",
+      "category": "Food",
+      "price": 13500,
+      "description": "Delicious traditional and modern Ugali Kuku prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-6.jpg",
+      "image_url": "/static/images/foods/food-6.jpg",
+      "image_name": "food-6.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-7",
+      "name": "Chips Kuku",
+      "category": "Food",
+      "price": 15500,
+      "description": "Delicious traditional and modern Chips Kuku prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-7.jpg",
+      "image_url": "/static/images/foods/food-7.jpg",
+      "image_name": "food-7.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-8",
+      "name": "Chips Mayai",
+      "category": "Food",
+      "price": 17500,
+      "description": "Delicious traditional and modern Chips Mayai prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-8.jpg",
+      "image_url": "/static/images/foods/food-8.jpg",
+      "image_name": "food-8.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-9",
+      "name": "Chips Mishkaki",
+      "category": "Food",
+      "price": 3500,
+      "description": "Delicious traditional and modern Chips Mishkaki prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-9.jpg",
+      "image_url": "/static/images/foods/food-9.jpg",
+      "image_name": "food-9.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-10",
+      "name": "Burger",
+      "category": "Food",
+      "price": 5500,
+      "description": "Delicious traditional and modern Burger prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-10.jpg",
+      "image_url": "/static/images/foods/food-10.jpg",
+      "image_name": "food-10.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-11",
+      "name": "Pizza",
+      "category": "Food",
+      "price": 15500,
+      "description": "Delicious traditional and modern Pizza prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-11.jpg",
+      "image_url": "/static/images/foods/food-11.jpg",
+      "image_name": "food-11.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-12",
+      "name": "Biryani",
+      "category": "Food",
+      "price": 9500,
+      "description": "Delicious traditional and modern Biryani prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-12.jpg",
+      "image_url": "/static/images/foods/food-12.jpg",
+      "image_name": "food-12.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-13",
+      "name": "Fried Rice",
+      "category": "Food",
+      "price": 11500,
+      "description": "Delicious traditional and modern Fried Rice prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-13.jpg",
+      "image_url": "/static/images/foods/food-13.jpg",
+      "image_name": "food-13.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-14",
+      "name": "Beef Stew",
+      "category": "Food",
+      "price": 13500,
+      "description": "Delicious traditional and modern Beef Stew prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-14.jpg",
+      "image_url": "/static/images/foods/food-14.jpg",
+      "image_name": "food-14.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-15",
+      "name": "Chicken Curry",
+      "category": "Food",
+      "price": 15500,
+      "description": "Delicious traditional and modern Chicken Curry prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-15.jpg",
+      "image_url": "/static/images/foods/food-15.jpg",
+      "image_name": "food-15.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-16",
+      "name": "Chapati Maharage",
+      "category": "Food",
+      "price": 17500,
+      "description": "Delicious traditional and modern Chapati Maharage prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-16.jpg",
+      "image_url": "/static/images/foods/food-16.jpg",
+      "image_name": "food-16.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-17",
+      "name": "Chapati Ndengu",
+      "category": "Food",
+      "price": 3500,
+      "description": "Delicious traditional and modern Chapati Ndengu prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-17.jpg",
+      "image_url": "/static/images/foods/food-17.jpg",
+      "image_name": "food-17.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-18",
+      "name": "Spaghetti",
+      "category": "Food",
+      "price": 5500,
+      "description": "Delicious traditional and modern Spaghetti prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-18.jpg",
+      "image_url": "/static/images/foods/food-18.jpg",
+      "image_name": "food-18.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-19",
+      "name": "Macaroni",
+      "category": "Food",
+      "price": 7500,
+      "description": "Delicious traditional and modern Macaroni prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-19.jpg",
+      "image_url": "/static/images/foods/food-19.jpg",
+      "image_name": "food-19.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-20",
+      "name": "Mishkaki",
+      "category": "Food",
+      "price": 9500,
+      "description": "Delicious traditional and modern Mishkaki prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-20.jpg",
+      "image_url": "/static/images/foods/food-20.jpg",
+      "image_name": "food-20.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-21",
+      "name": "Nyama Choma",
+      "category": "Food",
+      "price": 11500,
+      "description": "Delicious traditional and modern Nyama Choma prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-21.jpg",
+      "image_url": "/static/images/foods/food-21.jpg",
+      "image_name": "food-21.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-22",
+      "name": "Kuku Choma",
+      "category": "Food",
+      "price": 13500,
+      "description": "Delicious traditional and modern Kuku Choma prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-22.jpg",
+      "image_url": "/static/images/foods/food-22.jpg",
+      "image_name": "food-22.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-23",
+      "name": "Fish Grill",
+      "category": "Food",
+      "price": 15500,
+      "description": "Delicious traditional and modern Fish Grill prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-23.jpg",
+      "image_url": "/static/images/foods/food-23.jpg",
+      "image_name": "food-23.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-24",
+      "name": "Goat Meat",
+      "category": "Food",
+      "price": 17500,
+      "description": "Delicious traditional and modern Goat Meat prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-24.jpg",
+      "image_url": "/static/images/foods/food-24.jpg",
+      "image_name": "food-24.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-25",
+      "name": "Rice Beans",
+      "category": "Food",
+      "price": 3500,
+      "description": "Delicious traditional and modern Rice Beans prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-25.jpg",
+      "image_url": "/static/images/foods/food-25.jpg",
+      "image_name": "food-25.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-26",
+      "name": "Rice Beef",
+      "category": "Food",
+      "price": 5500,
+      "description": "Delicious traditional and modern Rice Beef prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-26.jpg",
+      "image_url": "/static/images/foods/food-26.jpg",
+      "image_name": "food-26.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-27",
+      "name": "Rice Chicken",
+      "category": "Food",
+      "price": 7500,
+      "description": "Delicious traditional and modern Rice Chicken prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-27.jpg",
+      "image_url": "/static/images/foods/food-27.jpg",
+      "image_name": "food-27.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-28",
+      "name": "Rice Fish",
+      "category": "Food",
+      "price": 9500,
+      "description": "Delicious traditional and modern Rice Fish prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-28.jpg",
+      "image_url": "/static/images/foods/food-28.jpg",
+      "image_name": "food-28.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-29",
+      "name": "Beef Burger",
+      "category": "Food",
+      "price": 11500,
+      "description": "Delicious traditional and modern Beef Burger prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-29.jpg",
+      "image_url": "/static/images/foods/food-29.jpg",
+      "image_name": "food-29.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-30",
+      "name": "Chicken Burger",
+      "category": "Food",
+      "price": 13500,
+      "description": "Delicious traditional and modern Chicken Burger prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-30.jpg",
+      "image_url": "/static/images/foods/food-30.jpg",
+      "image_name": "food-30.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-31",
+      "name": "Hot Dog",
+      "category": "Food",
+      "price": 15500,
+      "description": "Delicious traditional and modern Hot Dog prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-31.jpg",
+      "image_url": "/static/images/foods/food-31.jpg",
+      "image_name": "food-31.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-32",
+      "name": "Sandwich",
+      "category": "Food",
+      "price": 17500,
+      "description": "Delicious traditional and modern Sandwich prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-32.jpg",
+      "image_url": "/static/images/foods/food-32.jpg",
+      "image_name": "food-32.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-33",
+      "name": "Vegetable Rice",
+      "category": "Food",
+      "price": 3500,
+      "description": "Delicious traditional and modern Vegetable Rice prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-33.jpg",
+      "image_url": "/static/images/foods/food-33.jpg",
+      "image_name": "food-33.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-34",
+      "name": "Coconut Rice",
+      "category": "Food",
+      "price": 5500,
+      "description": "Delicious traditional and modern Coconut Rice prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-34.jpg",
+      "image_url": "/static/images/foods/food-34.jpg",
+      "image_name": "food-34.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-35",
+      "name": "Pilau Beef",
+      "category": "Food",
+      "price": 7500,
+      "description": "Delicious traditional and modern Pilau Beef prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-35.jpg",
+      "image_url": "/static/images/foods/food-35.jpg",
+      "image_name": "food-35.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-36",
+      "name": "Pilau Chicken",
+      "category": "Food",
+      "price": 9500,
+      "description": "Delicious traditional and modern Pilau Chicken prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-36.jpg",
+      "image_url": "/static/images/foods/food-36.jpg",
+      "image_name": "food-36.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-37",
+      "name": "Pilau Fish",
+      "category": "Food",
+      "price": 11500,
+      "description": "Delicious traditional and modern Pilau Fish prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-37.jpg",
+      "image_url": "/static/images/foods/food-37.jpg",
+      "image_name": "food-37.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-38",
+      "name": "Beef Pilau",
+      "category": "Food",
+      "price": 13500,
+      "description": "Delicious traditional and modern Beef Pilau prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-38.jpg",
+      "image_url": "/static/images/foods/food-38.jpg",
+      "image_name": "food-38.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-39",
+      "name": "Chicken Pilau",
+      "category": "Food",
+      "price": 15500,
+      "description": "Delicious traditional and modern Chicken Pilau prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-39.jpg",
+      "image_url": "/static/images/foods/food-39.jpg",
+      "image_name": "food-39.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "food-40",
+      "name": "Family Combo",
+      "category": "Food",
+      "price": 25500,
+      "description": "Delicious traditional and modern Family Combo prepared fresh by our local chefs.",
+      "imageUrl": "/static/images/foods/food-40.jpg",
+      "image_url": "/static/images/foods/food-40.jpg",
+      "image_name": "food-40.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-1",
+      "name": "Coca Cola",
+      "category": "Drink",
+      "price": 1500,
+      "description": "Refreshing Coca Cola served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-1.jpg",
+      "image_url": "/static/images/drinks/drink-1.jpg",
+      "image_name": "drink-1.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-2",
+      "name": "Fanta Orange",
+      "category": "Drink",
+      "price": 2700,
+      "description": "Refreshing Fanta Orange served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-2.jpg",
+      "image_url": "/static/images/drinks/drink-2.jpg",
+      "image_name": "drink-2.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-3",
+      "name": "Fanta Blackcurrant",
+      "category": "Drink",
+      "price": 3900,
+      "description": "Refreshing Fanta Blackcurrant served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-3.jpg",
+      "image_url": "/static/images/drinks/drink-3.jpg",
+      "image_name": "drink-3.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-4",
+      "name": "Sprite",
+      "category": "Drink",
+      "price": 5100,
+      "description": "Refreshing Sprite served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-4.jpg",
+      "image_url": "/static/images/drinks/drink-4.jpg",
+      "image_name": "drink-4.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-5",
+      "name": "Pepsi",
+      "category": "Drink",
+      "price": 6300,
+      "description": "Refreshing Pepsi served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-5.jpg",
+      "image_url": "/static/images/drinks/drink-5.jpg",
+      "image_name": "drink-5.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-6",
+      "name": "Mirinda",
+      "category": "Drink",
+      "price": 7500,
+      "description": "Refreshing Mirinda served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-6.jpg",
+      "image_url": "/static/images/drinks/drink-6.jpg",
+      "image_name": "drink-6.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-7",
+      "name": "Water Small",
+      "category": "Drink",
+      "price": 1500,
+      "description": "Refreshing Water Small served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-7.jpg",
+      "image_url": "/static/images/drinks/drink-7.jpg",
+      "image_name": "drink-7.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-8",
+      "name": "Water Large",
+      "category": "Drink",
+      "price": 2700,
+      "description": "Refreshing Water Large served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-8.jpg",
+      "image_url": "/static/images/drinks/drink-8.jpg",
+      "image_name": "drink-8.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-9",
+      "name": "Soda",
+      "category": "Drink",
+      "price": 3900,
+      "description": "Refreshing Soda served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-9.jpg",
+      "image_url": "/static/images/drinks/drink-9.jpg",
+      "image_name": "drink-9.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-10",
+      "name": "Juice Mango",
+      "category": "Drink",
+      "price": 5100,
+      "description": "Refreshing Juice Mango served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-10.jpg",
+      "image_url": "/static/images/drinks/drink-10.jpg",
+      "image_name": "drink-10.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-11",
+      "name": "Juice Orange",
+      "category": "Drink",
+      "price": 6300,
+      "description": "Refreshing Juice Orange served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-11.jpg",
+      "image_url": "/static/images/drinks/drink-11.jpg",
+      "image_name": "drink-11.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-12",
+      "name": "Juice Pineapple",
+      "category": "Drink",
+      "price": 7500,
+      "description": "Refreshing Juice Pineapple served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-12.jpg",
+      "image_url": "/static/images/drinks/drink-12.jpg",
+      "image_name": "drink-12.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-13",
+      "name": "Juice Passion",
+      "category": "Drink",
+      "price": 1500,
+      "description": "Refreshing Juice Passion served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-13.jpg",
+      "image_url": "/static/images/drinks/drink-13.jpg",
+      "image_name": "drink-13.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-14",
+      "name": "Juice Mixed",
+      "category": "Drink",
+      "price": 2700,
+      "description": "Refreshing Juice Mixed served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-14.jpg",
+      "image_url": "/static/images/drinks/drink-14.jpg",
+      "image_name": "drink-14.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-15",
+      "name": "Milk Shake Vanilla",
+      "category": "Drink",
+      "price": 6400,
+      "description": "Refreshing Milk Shake Vanilla served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-15.jpg",
+      "image_url": "/static/images/drinks/drink-15.jpg",
+      "image_name": "drink-15.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-16",
+      "name": "Milk Shake Chocolate",
+      "category": "Drink",
+      "price": 7600,
+      "description": "Refreshing Milk Shake Chocolate served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-16.jpg",
+      "image_url": "/static/images/drinks/drink-16.jpg",
+      "image_name": "drink-16.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-17",
+      "name": "Milk Shake Strawberry",
+      "category": "Drink",
+      "price": 8800,
+      "description": "Refreshing Milk Shake Strawberry served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-17.jpg",
+      "image_url": "/static/images/drinks/drink-17.jpg",
+      "image_name": "drink-17.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-18",
+      "name": "Coffee Black",
+      "category": "Drink",
+      "price": 7500,
+      "description": "Refreshing Coffee Black served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-18.jpg",
+      "image_url": "/static/images/drinks/drink-18.jpg",
+      "image_name": "drink-18.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-19",
+      "name": "Coffee Milk",
+      "category": "Drink",
+      "price": 1500,
+      "description": "Refreshing Coffee Milk served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-19.jpg",
+      "image_url": "/static/images/drinks/drink-19.jpg",
+      "image_name": "drink-19.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-20",
+      "name": "Tea Black",
+      "category": "Drink",
+      "price": 2700,
+      "description": "Refreshing Tea Black served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-20.jpg",
+      "image_url": "/static/images/drinks/drink-20.jpg",
+      "image_name": "drink-20.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-21",
+      "name": "Tea Milk",
+      "category": "Drink",
+      "price": 3900,
+      "description": "Refreshing Tea Milk served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-21.jpg",
+      "image_url": "/static/images/drinks/drink-21.jpg",
+      "image_name": "drink-21.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-22",
+      "name": "Tea Masala",
+      "category": "Drink",
+      "price": 5100,
+      "description": "Refreshing Tea Masala served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-22.jpg",
+      "image_url": "/static/images/drinks/drink-22.jpg",
+      "image_name": "drink-22.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-23",
+      "name": "Energy Drink",
+      "category": "Drink",
+      "price": 6300,
+      "description": "Refreshing Energy Drink served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-23.jpg",
+      "image_url": "/static/images/drinks/drink-23.jpg",
+      "image_name": "drink-23.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-24",
+      "name": "Malt Drink",
+      "category": "Drink",
+      "price": 7500,
+      "description": "Refreshing Malt Drink served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-24.jpg",
+      "image_url": "/static/images/drinks/drink-24.jpg",
+      "image_name": "drink-24.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-25",
+      "name": "Lemon Juice",
+      "category": "Drink",
+      "price": 1500,
+      "description": "Refreshing Lemon Juice served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-25.jpg",
+      "image_url": "/static/images/drinks/drink-25.jpg",
+      "image_name": "drink-25.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-26",
+      "name": "Ginger Juice",
+      "category": "Drink",
+      "price": 2700,
+      "description": "Refreshing Ginger Juice served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-26.jpg",
+      "image_url": "/static/images/drinks/drink-26.jpg",
+      "image_name": "drink-26.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-27",
+      "name": "Iced Tea",
+      "category": "Drink",
+      "price": 3900,
+      "description": "Refreshing Iced Tea served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-27.jpg",
+      "image_url": "/static/images/drinks/drink-27.jpg",
+      "image_name": "drink-27.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-28",
+      "name": "Iced Coffee",
+      "category": "Drink",
+      "price": 5100,
+      "description": "Refreshing Iced Coffee served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-28.jpg",
+      "image_url": "/static/images/drinks/drink-28.jpg",
+      "image_name": "drink-28.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-29",
+      "name": "Smoothie Mango",
+      "category": "Drink",
+      "price": 8800,
+      "description": "Refreshing Smoothie Mango served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-29.jpg",
+      "image_url": "/static/images/drinks/drink-29.jpg",
+      "image_name": "drink-29.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-30",
+      "name": "Smoothie Banana",
+      "category": "Drink",
+      "price": 10000,
+      "description": "Refreshing Smoothie Banana served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-30.jpg",
+      "image_url": "/static/images/drinks/drink-30.jpg",
+      "image_name": "drink-30.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-31",
+      "name": "Smoothie Avocado",
+      "category": "Drink",
+      "price": 4000,
+      "description": "Refreshing Smoothie Avocado served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-31.jpg",
+      "image_url": "/static/images/drinks/drink-31.jpg",
+      "image_name": "drink-31.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-32",
+      "name": "Smoothie Mixed",
+      "category": "Drink",
+      "price": 5200,
+      "description": "Refreshing Smoothie Mixed served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-32.jpg",
+      "image_url": "/static/images/drinks/drink-32.jpg",
+      "image_name": "drink-32.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-33",
+      "name": "Espresso",
+      "category": "Drink",
+      "price": 3900,
+      "description": "Refreshing Espresso served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-33.jpg",
+      "image_url": "/static/images/drinks/drink-33.jpg",
+      "image_name": "drink-33.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-34",
+      "name": "Cappuccino",
+      "category": "Drink",
+      "price": 5100,
+      "description": "Refreshing Cappuccino served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-34.jpg",
+      "image_url": "/static/images/drinks/drink-34.jpg",
+      "image_name": "drink-34.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-35",
+      "name": "Latte",
+      "category": "Drink",
+      "price": 6300,
+      "description": "Refreshing Latte served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-35.jpg",
+      "image_url": "/static/images/drinks/drink-35.jpg",
+      "image_name": "drink-35.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-36",
+      "name": "Mocha",
+      "category": "Drink",
+      "price": 7500,
+      "description": "Refreshing Mocha served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-36.jpg",
+      "image_url": "/static/images/drinks/drink-36.jpg",
+      "image_name": "drink-36.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-37",
+      "name": "Hot Chocolate",
+      "category": "Drink",
+      "price": 1500,
+      "description": "Refreshing Hot Chocolate served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-37.jpg",
+      "image_url": "/static/images/drinks/drink-37.jpg",
+      "image_name": "drink-37.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-38",
+      "name": "Fresh Milk",
+      "category": "Drink",
+      "price": 2700,
+      "description": "Refreshing Fresh Milk served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-38.jpg",
+      "image_url": "/static/images/drinks/drink-38.jpg",
+      "image_name": "drink-38.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-39",
+      "name": "Yoghurt Drink",
+      "category": "Drink",
+      "price": 3900,
+      "description": "Refreshing Yoghurt Drink served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-39.jpg",
+      "image_url": "/static/images/drinks/drink-39.jpg",
+      "image_name": "drink-39.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "drink-40",
+      "name": "Special Juice",
+      "category": "Drink",
+      "price": 5100,
+      "description": "Refreshing Special Juice served chilled or hot per your preference.",
+      "imageUrl": "/static/images/drinks/drink-40.jpg",
+      "image_url": "/static/images/drinks/drink-40.jpg",
+      "image_name": "drink-40.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-1",
+      "name": "Banana",
+      "category": "Fruit",
+      "price": 1000,
+      "description": "Sweet, fresh organic Banana sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-1.jpg",
+      "image_url": "/static/images/fruits/fruit-1.jpg",
+      "image_name": "fruit-1.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-2",
+      "name": "Apple",
+      "category": "Fruit",
+      "price": 2000,
+      "description": "Sweet, fresh organic Apple sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-2.jpg",
+      "image_url": "/static/images/fruits/fruit-2.jpg",
+      "image_name": "fruit-2.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-3",
+      "name": "Orange",
+      "category": "Fruit",
+      "price": 3000,
+      "description": "Sweet, fresh organic Orange sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-3.jpg",
+      "image_url": "/static/images/fruits/fruit-3.jpg",
+      "image_name": "fruit-3.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-4",
+      "name": "Mango",
+      "category": "Fruit",
+      "price": 4000,
+      "description": "Sweet, fresh organic Mango sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-4.jpg",
+      "image_url": "/static/images/fruits/fruit-4.jpg",
+      "image_name": "fruit-4.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-5",
+      "name": "Pineapple",
+      "category": "Fruit",
+      "price": 5000,
+      "description": "Sweet, fresh organic Pineapple sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-5.jpg",
+      "image_url": "/static/images/fruits/fruit-5.jpg",
+      "image_name": "fruit-5.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-6",
+      "name": "Watermelon",
+      "category": "Fruit",
+      "price": 1000,
+      "description": "Sweet, fresh organic Watermelon sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-6.jpg",
+      "image_url": "/static/images/fruits/fruit-6.jpg",
+      "image_name": "fruit-6.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-7",
+      "name": "Papaya",
+      "category": "Fruit",
+      "price": 2000,
+      "description": "Sweet, fresh organic Papaya sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-7.jpg",
+      "image_url": "/static/images/fruits/fruit-7.jpg",
+      "image_name": "fruit-7.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-8",
+      "name": "Avocado",
+      "category": "Fruit",
+      "price": 3000,
+      "description": "Sweet, fresh organic Avocado sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-8.jpg",
+      "image_url": "/static/images/fruits/fruit-8.jpg",
+      "image_name": "fruit-8.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-9",
+      "name": "Passion Fruit",
+      "category": "Fruit",
+      "price": 4000,
+      "description": "Sweet, fresh organic Passion Fruit sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-9.jpg",
+      "image_url": "/static/images/fruits/fruit-9.jpg",
+      "image_name": "fruit-9.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-10",
+      "name": "Grapes",
+      "category": "Fruit",
+      "price": 5000,
+      "description": "Sweet, fresh organic Grapes sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-10.jpg",
+      "image_url": "/static/images/fruits/fruit-10.jpg",
+      "image_name": "fruit-10.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-11",
+      "name": "Strawberry",
+      "category": "Fruit",
+      "price": 1000,
+      "description": "Sweet, fresh organic Strawberry sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-11.jpg",
+      "image_url": "/static/images/fruits/fruit-11.jpg",
+      "image_name": "fruit-11.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-12",
+      "name": "Pear",
+      "category": "Fruit",
+      "price": 2000,
+      "description": "Sweet, fresh organic Pear sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-12.jpg",
+      "image_url": "/static/images/fruits/fruit-12.jpg",
+      "image_name": "fruit-12.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-13",
+      "name": "Lemon",
+      "category": "Fruit",
+      "price": 3000,
+      "description": "Sweet, fresh organic Lemon sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-13.jpg",
+      "image_url": "/static/images/fruits/fruit-13.jpg",
+      "image_name": "fruit-13.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-14",
+      "name": "Lime",
+      "category": "Fruit",
+      "price": 4000,
+      "description": "Sweet, fresh organic Lime sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-14.jpg",
+      "image_url": "/static/images/fruits/fruit-14.jpg",
+      "image_name": "fruit-14.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-15",
+      "name": "Coconut",
+      "category": "Fruit",
+      "price": 5000,
+      "description": "Sweet, fresh organic Coconut sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-15.jpg",
+      "image_url": "/static/images/fruits/fruit-15.jpg",
+      "image_name": "fruit-15.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-16",
+      "name": "Guava",
+      "category": "Fruit",
+      "price": 1000,
+      "description": "Sweet, fresh organic Guava sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-16.jpg",
+      "image_url": "/static/images/fruits/fruit-16.jpg",
+      "image_name": "fruit-16.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-17",
+      "name": "Jackfruit",
+      "category": "Fruit",
+      "price": 2000,
+      "description": "Sweet, fresh organic Jackfruit sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-17.jpg",
+      "image_url": "/static/images/fruits/fruit-17.jpg",
+      "image_name": "fruit-17.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-18",
+      "name": "Dates",
+      "category": "Fruit",
+      "price": 3000,
+      "description": "Sweet, fresh organic Dates sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-18.jpg",
+      "image_url": "/static/images/fruits/fruit-18.jpg",
+      "image_name": "fruit-18.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-19",
+      "name": "Plum",
+      "category": "Fruit",
+      "price": 4000,
+      "description": "Sweet, fresh organic Plum sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-19.jpg",
+      "image_url": "/static/images/fruits/fruit-19.jpg",
+      "image_name": "fruit-19.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-20",
+      "name": "Peach",
+      "category": "Fruit",
+      "price": 5000,
+      "description": "Sweet, fresh organic Peach sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-20.jpg",
+      "image_url": "/static/images/fruits/fruit-20.jpg",
+      "image_name": "fruit-20.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-21",
+      "name": "Kiwi",
+      "category": "Fruit",
+      "price": 1000,
+      "description": "Sweet, fresh organic Kiwi sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-21.jpg",
+      "image_url": "/static/images/fruits/fruit-21.jpg",
+      "image_name": "fruit-21.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-22",
+      "name": "Mixed Fruit Bowl",
+      "category": "Fruit",
+      "price": 2000,
+      "description": "Sweet, fresh organic Mixed Fruit Bowl sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-22.jpg",
+      "image_url": "/static/images/fruits/fruit-22.jpg",
+      "image_name": "fruit-22.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-23",
+      "name": "Fruit Salad",
+      "category": "Fruit",
+      "price": 3000,
+      "description": "Sweet, fresh organic Fruit Salad sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-23.jpg",
+      "image_url": "/static/images/fruits/fruit-23.jpg",
+      "image_name": "fruit-23.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-24",
+      "name": "Fruit Platter",
+      "category": "Fruit",
+      "price": 4000,
+      "description": "Sweet, fresh organic Fruit Platter sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-24.jpg",
+      "image_url": "/static/images/fruits/fruit-24.jpg",
+      "image_name": "fruit-24.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-25",
+      "name": "Banana Bowl",
+      "category": "Fruit",
+      "price": 5000,
+      "description": "Sweet, fresh organic Banana Bowl sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-25.jpg",
+      "image_url": "/static/images/fruits/fruit-25.jpg",
+      "image_name": "fruit-25.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-26",
+      "name": "Apple Bowl",
+      "category": "Fruit",
+      "price": 1000,
+      "description": "Sweet, fresh organic Apple Bowl sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-26.jpg",
+      "image_url": "/static/images/fruits/fruit-26.jpg",
+      "image_name": "fruit-26.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-27",
+      "name": "Orange Bowl",
+      "category": "Fruit",
+      "price": 2000,
+      "description": "Sweet, fresh organic Orange Bowl sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-27.jpg",
+      "image_url": "/static/images/fruits/fruit-27.jpg",
+      "image_name": "fruit-27.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-28",
+      "name": "Mango Bowl",
+      "category": "Fruit",
+      "price": 3000,
+      "description": "Sweet, fresh organic Mango Bowl sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-28.jpg",
+      "image_url": "/static/images/fruits/fruit-28.jpg",
+      "image_name": "fruit-28.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-29",
+      "name": "Pineapple Bowl",
+      "category": "Fruit",
+      "price": 4000,
+      "description": "Sweet, fresh organic Pineapple Bowl sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-29.jpg",
+      "image_url": "/static/images/fruits/fruit-29.jpg",
+      "image_name": "fruit-29.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-30",
+      "name": "Watermelon Bowl",
+      "category": "Fruit",
+      "price": 5000,
+      "description": "Sweet, fresh organic Watermelon Bowl sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-30.jpg",
+      "image_url": "/static/images/fruits/fruit-30.jpg",
+      "image_name": "fruit-30.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-31",
+      "name": "Papaya Bowl",
+      "category": "Fruit",
+      "price": 1000,
+      "description": "Sweet, fresh organic Papaya Bowl sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-31.jpg",
+      "image_url": "/static/images/fruits/fruit-31.jpg",
+      "image_name": "fruit-31.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-32",
+      "name": "Avocado Bowl",
+      "category": "Fruit",
+      "price": 2000,
+      "description": "Sweet, fresh organic Avocado Bowl sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-32.jpg",
+      "image_url": "/static/images/fruits/fruit-32.jpg",
+      "image_name": "fruit-32.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-33",
+      "name": "Tropical Mix",
+      "category": "Fruit",
+      "price": 3000,
+      "description": "Sweet, fresh organic Tropical Mix sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-33.jpg",
+      "image_url": "/static/images/fruits/fruit-33.jpg",
+      "image_name": "fruit-33.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-34",
+      "name": "Fresh Mix",
+      "category": "Fruit",
+      "price": 4000,
+      "description": "Sweet, fresh organic Fresh Mix sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-34.jpg",
+      "image_url": "/static/images/fruits/fruit-34.jpg",
+      "image_name": "fruit-34.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-35",
+      "name": "Premium Mix",
+      "category": "Fruit",
+      "price": 5000,
+      "description": "Sweet, fresh organic Premium Mix sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-35.jpg",
+      "image_url": "/static/images/fruits/fruit-35.jpg",
+      "image_name": "fruit-35.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-36",
+      "name": "Family Fruit Pack",
+      "category": "Fruit",
+      "price": 5000,
+      "description": "Sweet, fresh organic Family Fruit Pack sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-36.jpg",
+      "image_url": "/static/images/fruits/fruit-36.jpg",
+      "image_name": "fruit-36.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-37",
+      "name": "Kids Fruit Pack",
+      "category": "Fruit",
+      "price": 6000,
+      "description": "Sweet, fresh organic Kids Fruit Pack sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-37.jpg",
+      "image_url": "/static/images/fruits/fruit-37.jpg",
+      "image_name": "fruit-37.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-38",
+      "name": "Healthy Bowl",
+      "category": "Fruit",
+      "price": 3000,
+      "description": "Sweet, fresh organic Healthy Bowl sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-38.jpg",
+      "image_url": "/static/images/fruits/fruit-38.jpg",
+      "image_name": "fruit-38.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-39",
+      "name": "Vitamin Bowl",
+      "category": "Fruit",
+      "price": 4000,
+      "description": "Sweet, fresh organic Vitamin Bowl sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-39.jpg",
+      "image_url": "/static/images/fruits/fruit-39.jpg",
+      "image_name": "fruit-39.jpg",
+      "isAvailable": true
+    },
+    {
+      "id": "fruit-40",
+      "name": "Special Fruit Combo",
+      "category": "Fruit",
+      "price": 9000,
+      "description": "Sweet, fresh organic Special Fruit Combo sourced from domestic farms.",
+      "imageUrl": "/static/images/fruits/fruit-40.jpg",
+      "image_url": "/static/images/fruits/fruit-40.jpg",
+      "image_name": "fruit-40.jpg",
+      "isAvailable": true
+    }
+  ],
+  "tables": [
+    {
+      "id": 1,
+      "qrPath": "/static/qr/table_1.png",
+      "status": "Empty"
+    },
+    {
+      "id": 2,
+      "qrPath": "/static/qr/table_2.png",
+      "status": "Empty"
+    },
+    {
+      "id": 3,
+      "qrPath": "/static/qr/table_3.png",
+      "status": "Empty"
+    },
+    {
+      "id": 4,
+      "qrPath": "/static/qr/table_4.png",
+      "status": "Empty"
+    },
+    {
+      "id": 5,
+      "qrPath": "/static/qr/table_5.png",
+      "status": "Empty"
+    },
+    {
+      "id": 6,
+      "qrPath": "/static/qr/table_6.png",
+      "status": "Empty"
+    },
+    {
+      "id": 7,
+      "qrPath": "/static/qr/table_7.png",
+      "status": "Empty"
+    },
+    {
+      "id": 8,
+      "qrPath": "/static/qr/table_8.png",
+      "status": "Empty"
+    },
+    {
+      "id": 9,
+      "qrPath": "/static/qr/table_9.png",
+      "status": "Empty"
+    },
+    {
+      "id": 10,
+      "qrPath": "/static/qr/table_10.png",
+      "status": "Empty"
+    },
+    {
+      "id": 11,
+      "qrPath": "/static/qr/table_11.png",
+      "status": "Empty"
+    },
+    {
+      "id": 12,
+      "qrPath": "/static/qr/table_12.png",
+      "status": "Empty"
+    },
+    {
+      "id": 13,
+      "qrPath": "/static/qr/table_13.png",
+      "status": "Empty"
+    },
+    {
+      "id": 14,
+      "qrPath": "/static/qr/table_14.png",
+      "status": "Empty"
+    },
+    {
+      "id": 15,
+      "qrPath": "/static/qr/table_15.png",
+      "status": "Empty"
+    },
+    {
+      "id": 16,
+      "qrPath": "/static/qr/table_16.png",
+      "status": "Empty"
+    },
+    {
+      "id": 17,
+      "qrPath": "/static/qr/table_17.png",
+      "status": "Empty"
+    },
+    {
+      "id": 18,
+      "qrPath": "/static/qr/table_18.png",
+      "status": "Empty"
+    },
+    {
+      "id": 19,
+      "qrPath": "/static/qr/table_19.png",
+      "status": "Empty"
+    },
+    {
+      "id": 20,
+      "qrPath": "/static/qr/table_20.png",
+      "status": "Empty"
+    },
+    {
+      "id": 21,
+      "qrPath": "/static/qr/table_21.png",
+      "status": "Empty"
+    },
+    {
+      "id": 22,
+      "qrPath": "/static/qr/table_22.png",
+      "status": "Empty"
+    },
+    {
+      "id": 23,
+      "qrPath": "/static/qr/table_23.png",
+      "status": "Empty"
+    },
+    {
+      "id": 24,
+      "qrPath": "/static/qr/table_24.png",
+      "status": "Empty"
+    },
+    {
+      "id": 25,
+      "qrPath": "/static/qr/table_25.png",
+      "status": "Empty"
+    },
+    {
+      "id": 26,
+      "qrPath": "/static/qr/table_26.png",
+      "status": "Empty"
+    },
+    {
+      "id": 27,
+      "qrPath": "/static/qr/table_27.png",
+      "status": "Empty"
+    },
+    {
+      "id": 28,
+      "qrPath": "/static/qr/table_28.png",
+      "status": "Empty"
+    },
+    {
+      "id": 29,
+      "qrPath": "/static/qr/table_29.png",
+      "status": "Empty"
+    },
+    {
+      "id": 30,
+      "qrPath": "/static/qr/table_30.png",
+      "status": "Empty"
+    },
+    {
+      "id": 31,
+      "qrPath": "/static/qr/table_31.png",
+      "status": "Empty"
+    },
+    {
+      "id": 32,
+      "qrPath": "/static/qr/table_32.png",
+      "status": "Empty"
+    },
+    {
+      "id": 33,
+      "qrPath": "/static/qr/table_33.png",
+      "status": "Empty"
+    },
+    {
+      "id": 34,
+      "qrPath": "/static/qr/table_34.png",
+      "status": "Empty"
+    },
+    {
+      "id": 35,
+      "qrPath": "/static/qr/table_35.png",
+      "status": "Empty"
+    },
+    {
+      "id": 36,
+      "qrPath": "/static/qr/table_36.png",
+      "status": "Empty"
+    },
+    {
+      "id": 37,
+      "qrPath": "/static/qr/table_37.png",
+      "status": "Empty"
+    },
+    {
+      "id": 38,
+      "qrPath": "/static/qr/table_38.png",
+      "status": "Empty"
+    },
+    {
+      "id": 39,
+      "qrPath": "/static/qr/table_39.png",
+      "status": "Empty"
+    },
+    {
+      "id": 40,
+      "qrPath": "/static/qr/table_40.png",
+      "status": "Empty"
+    },
+    {
+      "id": 41,
+      "qrPath": "/static/qr/table_41.png",
+      "status": "Empty"
+    },
+    {
+      "id": 42,
+      "qrPath": "/static/qr/table_42.png",
+      "status": "Empty"
+    },
+    {
+      "id": 43,
+      "qrPath": "/static/qr/table_43.png",
+      "status": "Empty"
+    },
+    {
+      "id": 44,
+      "qrPath": "/static/qr/table_44.png",
+      "status": "Empty"
+    },
+    {
+      "id": 45,
+      "qrPath": "/static/qr/table_45.png",
+      "status": "Empty"
+    },
+    {
+      "id": 46,
+      "qrPath": "/static/qr/table_46.png",
+      "status": "Empty"
+    },
+    {
+      "id": 47,
+      "qrPath": "/static/qr/table_47.png",
+      "status": "Empty"
+    },
+    {
+      "id": 48,
+      "qrPath": "/static/qr/table_48.png",
+      "status": "Empty"
+    },
+    {
+      "id": 49,
+      "qrPath": "/static/qr/table_49.png",
+      "status": "Empty"
+    },
+    {
+      "id": 50,
+      "qrPath": "/static/qr/table_50.png",
+      "status": "Empty"
+    },
+    {
+      "id": 51,
+      "qrPath": "/static/qr/table_51.png",
+      "status": "Empty"
+    },
+    {
+      "id": 52,
+      "qrPath": "/static/qr/table_52.png",
+      "status": "Empty"
+    },
+    {
+      "id": 53,
+      "qrPath": "/static/qr/table_53.png",
+      "status": "Empty"
+    },
+    {
+      "id": 54,
+      "qrPath": "/static/qr/table_54.png",
+      "status": "Empty"
+    },
+    {
+      "id": 55,
+      "qrPath": "/static/qr/table_55.png",
+      "status": "Empty"
+    },
+    {
+      "id": 56,
+      "qrPath": "/static/qr/table_56.png",
+      "status": "Empty"
+    },
+    {
+      "id": 57,
+      "qrPath": "/static/qr/table_57.png",
+      "status": "Empty"
+    },
+    {
+      "id": 58,
+      "qrPath": "/static/qr/table_58.png",
+      "status": "Empty"
+    },
+    {
+      "id": 59,
+      "qrPath": "/static/qr/table_59.png",
+      "status": "Empty"
+    },
+    {
+      "id": 60,
+      "qrPath": "/static/qr/table_60.png",
+      "status": "Empty"
+    },
+    {
+      "id": 61,
+      "qrPath": "/static/qr/table_61.png",
+      "status": "Empty"
+    },
+    {
+      "id": 62,
+      "qrPath": "/static/qr/table_62.png",
+      "status": "Empty"
+    },
+    {
+      "id": 63,
+      "qrPath": "/static/qr/table_63.png",
+      "status": "Empty"
+    },
+    {
+      "id": 64,
+      "qrPath": "/static/qr/table_64.png",
+      "status": "Empty"
+    },
+    {
+      "id": 65,
+      "qrPath": "/static/qr/table_65.png",
+      "status": "Empty"
+    },
+    {
+      "id": 66,
+      "qrPath": "/static/qr/table_66.png",
+      "status": "Empty"
+    },
+    {
+      "id": 67,
+      "qrPath": "/static/qr/table_67.png",
+      "status": "Empty"
+    },
+    {
+      "id": 68,
+      "qrPath": "/static/qr/table_68.png",
+      "status": "Empty"
+    },
+    {
+      "id": 69,
+      "qrPath": "/static/qr/table_69.png",
+      "status": "Empty"
+    },
+    {
+      "id": 70,
+      "qrPath": "/static/qr/table_70.png",
+      "status": "Empty"
+    },
+    {
+      "id": 71,
+      "qrPath": "/static/qr/table_71.png",
+      "status": "Empty"
+    },
+    {
+      "id": 72,
+      "qrPath": "/static/qr/table_72.png",
+      "status": "Empty"
+    },
+    {
+      "id": 73,
+      "qrPath": "/static/qr/table_73.png",
+      "status": "Empty"
+    },
+    {
+      "id": 74,
+      "qrPath": "/static/qr/table_74.png",
+      "status": "Empty"
+    },
+    {
+      "id": 75,
+      "qrPath": "/static/qr/table_75.png",
+      "status": "Empty"
+    },
+    {
+      "id": 76,
+      "qrPath": "/static/qr/table_76.png",
+      "status": "Empty"
+    },
+    {
+      "id": 77,
+      "qrPath": "/static/qr/table_77.png",
+      "status": "Empty"
+    },
+    {
+      "id": 78,
+      "qrPath": "/static/qr/table_78.png",
+      "status": "Empty"
+    },
+    {
+      "id": 79,
+      "qrPath": "/static/qr/table_79.png",
+      "status": "Empty"
+    },
+    {
+      "id": 80,
+      "qrPath": "/static/qr/table_80.png",
+      "status": "Empty"
+    },
+    {
+      "id": 81,
+      "qrPath": "/static/qr/table_81.png",
+      "status": "Empty"
+    },
+    {
+      "id": 82,
+      "qrPath": "/static/qr/table_82.png",
+      "status": "Empty"
+    },
+    {
+      "id": 83,
+      "qrPath": "/static/qr/table_83.png",
+      "status": "Empty"
+    },
+    {
+      "id": 84,
+      "qrPath": "/static/qr/table_84.png",
+      "status": "Empty"
+    },
+    {
+      "id": 85,
+      "qrPath": "/static/qr/table_85.png",
+      "status": "Empty"
+    },
+    {
+      "id": 86,
+      "qrPath": "/static/qr/table_86.png",
+      "status": "Empty"
+    },
+    {
+      "id": 87,
+      "qrPath": "/static/qr/table_87.png",
+      "status": "Empty"
+    },
+    {
+      "id": 88,
+      "qrPath": "/static/qr/table_88.png",
+      "status": "Empty"
+    },
+    {
+      "id": 89,
+      "qrPath": "/static/qr/table_89.png",
+      "status": "Empty"
+    },
+    {
+      "id": 90,
+      "qrPath": "/static/qr/table_90.png",
+      "status": "Empty"
+    },
+    {
+      "id": 91,
+      "qrPath": "/static/qr/table_91.png",
+      "status": "Empty"
+    },
+    {
+      "id": 92,
+      "qrPath": "/static/qr/table_92.png",
+      "status": "Empty"
+    },
+    {
+      "id": 93,
+      "qrPath": "/static/qr/table_93.png",
+      "status": "Empty"
+    },
+    {
+      "id": 94,
+      "qrPath": "/static/qr/table_94.png",
+      "status": "Empty"
+    },
+    {
+      "id": 95,
+      "qrPath": "/static/qr/table_95.png",
+      "status": "Empty"
+    },
+    {
+      "id": 96,
+      "qrPath": "/static/qr/table_96.png",
+      "status": "Empty"
+    },
+    {
+      "id": 97,
+      "qrPath": "/static/qr/table_97.png",
+      "status": "Empty"
+    },
+    {
+      "id": 98,
+      "qrPath": "/static/qr/table_98.png",
+      "status": "Empty"
+    },
+    {
+      "id": 99,
+      "qrPath": "/static/qr/table_99.png",
+      "status": "Empty"
+    },
+    {
+      "id": 100,
+      "qrPath": "/static/qr/table_100.png",
+      "status": "Empty"
+    }
+  ],
+  "orders": [],
+  "payments": [],
+  "notifications": [],
+  "auditLogs": [
+    {
+      "id": "8e2d76b2-ca9b-4225-80e6-6ba4e6d58148",
+      "userId": "2b9d616b-98c9-40c6-97dc-54e8b9eb156c",
+      "username": "superadmin",
+      "role": "Super Admin",
+      "action": "Logged into Dashboard",
+      "timestamp": "2026-06-02T07:51:36.315Z"
+    }
+  ],
+  "privacySettings": {
+    "maskFinancialMetrics": false,
+    "maskCustomerData": false,
+    "maskPayments": false
+  }
+}
